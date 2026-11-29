@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 0 个，剔除 0 个",
-  "updated_at": "2026-11-29 00:30:29",
+  "last_action": "本轮新纳入 0 个，剔除 1 个",
+  "updated_at": "2026-11-29 12:45:10",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -112,10 +112,10 @@
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-11-14 05:43:59",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "not_found",
-        "last_fail": "2026-11-29 00:30 not_found"
+        "last_fail": "2026-11-29 12:45 not_found"
       }
     },
     "NOVITA_KEY": {
@@ -223,15 +223,16 @@
         "adopted_at": "2026-11-27 01:58:57",
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
-        "last_status": "skipped"
+        "last_status": "ok"
       },
       "XingChenAGI/XingChenGSR-V1.0": {
         "context": "",
         "basis": "确认免费",
         "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "skipped"
+        "last_status": "bad_request",
+        "last_fail": "2026-11-29 12:45 bad_request"
       },
       "deepseek-ai/DeepSeek-R1": {
         "context": 163840,
@@ -239,7 +240,7 @@
         "adopted_at": "2026-11-27 01:58:57",
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
-        "last_status": "skipped"
+        "last_status": "ok"
       },
       "moonshotai/Kimi-K2.7-Code": {
         "context": 262144,
@@ -256,15 +257,6 @@
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
         "last_status": "skipped"
-      },
-      "OpenMOSS-Team/MOSS-Image": {
-        "context": "",
-        "basis": "确认免费",
-        "adopted_at": "2026-11-28 13:37:02",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-11-29 00:30 bad_request",
-        "last_status": "bad_request"
       }
     }
   }
