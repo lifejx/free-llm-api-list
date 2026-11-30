@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 1 个，剔除 1 个",
-  "updated_at": "2026-11-30 00:38:33",
+  "last_action": "本轮新纳入 0 个，剔除 1 个",
+  "updated_at": "2026-11-30 13:20:04",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -216,15 +216,6 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "XingChenAGI/XingChenGSR-V1.0": {
-        "context": "",
-        "basis": "确认免费",
-        "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "bad_request",
-        "last_fail": "2026-11-30 00:38 bad_request"
-      },
       "deepseek-ai/DeepSeek-R1": {
         "context": 163840,
         "basis": "确认免费",
@@ -253,9 +244,9 @@
         "context": "",
         "basis": "确认免费",
         "adopted_at": "2026-11-30 00:38:05",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-11-30 00:38 bad_request",
+        "last_fail": "2026-11-30 13:20 bad_request",
         "last_status": "bad_request"
       }
     }
