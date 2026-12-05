@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 1 个，剔除 1 个",
-  "updated_at": "2026-12-05 06:55:14",
+  "last_action": "本轮新纳入 2 个，剔除 1 个",
+  "updated_at": "2026-12-05 13:21:46",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -128,10 +128,18 @@
         "context": 1000000,
         "basis": "确认免费",
         "adopted_at": "2026-12-05 06:54:54",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-05 06:55 bad_request",
+        "last_fail": "2026-12-05 13:21 bad_request",
         "last_status": "bad_request"
+      },
+      "stealth/tinsel-alpha": {
+        "context": 1048576,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-05 13:20:15",
+        "fail_streak": 0,
+        "note": "自动发现（确认免费）",
+        "last_status": "ok"
       }
     },
     "NOVITA_KEY": {
@@ -273,13 +281,13 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "OpenMOSS-Team/MOSS-Image": {
+      "XingChenAGI/XingChenGSR-V1.0": {
         "context": "",
         "basis": "确认免费",
-        "adopted_at": "2026-12-04 20:09:39",
-        "fail_streak": 2,
+        "adopted_at": "2026-12-05 13:20:15",
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-05 06:55 bad_request",
+        "last_fail": "2026-12-05 13:21 bad_request",
         "last_status": "bad_request"
       }
     }
