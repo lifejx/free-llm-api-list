@@ -180,3 +180,4 @@
 {"at":"2026-12-05 06:54:54","ok":30,"catalog_only":6,"total":106,"adopted":1,"dropped":1,"changes":[]}
 {"at":"2026-12-05 13:20:15","ok":32,"catalog_only":6,"total":107,"adopted":2,"dropped":1,"changes":[{"provider":"硅基流动 SiliconFlow","env":"SILICONFLOW_KEY","model":"Qwen/Qwen3.5-4B","from":"network_error","to":"ok"},{"provider":"OpenRouter","env":"OPENROUTER_KEY","model":"stealth/tinsel-alpha","from":"new","to":"ok"}]}
 {"at":"2026-12-06 00:42:19","ok":31,"catalog_only":6,"total":107,"adopted":1,"dropped":1,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4-flash-250414","from":"ok","to":"rate_limited"}]}
+{"at":"2026-12-06 12:57:04","ok":30,"catalog_only":6,"total":107,"adopted":1,"dropped":1,"changes":[{"provider":"硅基流动 SiliconFlow","env":"SILICONFLOW_KEY","model":"XingChenAGI/Xing4.0-29B","from":"ok","to":"auth_error"}]}
