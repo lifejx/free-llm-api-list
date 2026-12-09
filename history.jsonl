@@ -186,3 +186,4 @@
 {"at":"2026-12-08 05:12:29","ok":32,"catalog_only":6,"total":106,"adopted":1,"dropped":2,"changes":[]}
 {"at":"2026-12-08 17:06:16","ok":30,"catalog_only":6,"total":105,"adopted":1,"dropped":1,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4.7-flash","from":"ok","to":"rate_limited"},{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4-flash-250414","from":"ok","to":"rate_limited"}]}
 {"at":"2026-12-09 09:31:19","ok":30,"catalog_only":6,"total":106,"adopted":2,"dropped":1,"changes":[{"provider":"硅基流动 SiliconFlow","env":"SILICONFLOW_KEY","model":"deepseek-ai/DeepSeek-R1","from":"ok","to":"network_error"},{"provider":"OpenRouter","env":"OPENROUTER_KEY","model":"meta/muse-ember-1.1:free","from":"new","to":"ok"}]}
+{"at":"2026-12-10 06:57:04","ok":31,"catalog_only":6,"total":106,"adopted":1,"dropped":1,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4-flash-250414","from":"rate_limited","to":"ok"}]}
