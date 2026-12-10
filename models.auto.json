@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
   "last_action": "本轮新纳入 1 个，剔除 1 个",
-  "updated_at": "2026-12-10 06:58:13",
+  "updated_at": "2026-12-10 20:13:09",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -88,17 +88,19 @@
         "context": 1024000,
         "basis": "确认免费",
         "adopted_at": "2026-11-11 23:42:59",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "not_found",
+        "last_fail": "2026-12-10 20:13 not_found"
       },
       "particle-ai/particle-1:free": {
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-11-13 12:14:26",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "not_found",
+        "last_fail": "2026-12-10 20:13 not_found"
       },
       "recursive/flint-v1.1:free": {
         "context": 262144,
@@ -136,9 +138,9 @@
         "context": 1000000,
         "basis": "确认免费",
         "adopted_at": "2026-12-10 06:57:04",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-10 06:58 bad_request",
+        "last_fail": "2026-12-10 20:13 bad_request",
         "last_status": "bad_request"
       }
     },
@@ -273,13 +275,13 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "OpenMOSS-Team/MOSS-Image": {
+      "XingChenAGI/XingChenGSR-V1.0": {
         "context": "",
         "basis": "确认免费",
-        "adopted_at": "2026-12-09 09:31:19",
-        "fail_streak": 2,
+        "adopted_at": "2026-12-10 20:10:32",
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-10 06:58 bad_request",
+        "last_fail": "2026-12-10 20:13 bad_request",
         "last_status": "bad_request"
       }
     }
