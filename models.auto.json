@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
   "last_action": "本轮新纳入 1 个，剔除 3 个",
-  "updated_at": "2026-12-12 09:00:25",
+  "updated_at": "2026-12-13 07:31:54",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -100,15 +100,6 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "stealth/tinsel-alpha": {
-        "context": 1048576,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-05 13:20:15",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "not_found",
-        "last_fail": "2026-12-12 09:00 not_found"
-      },
       "meta/muse-ember-1.1:free": {
         "context": 1048576,
         "basis": "确认免费",
@@ -121,9 +112,9 @@
         "context": 1000000,
         "basis": "确认免费",
         "adopted_at": "2026-12-12 08:59:40",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-12 09:00 bad_request",
+        "last_fail": "2026-12-13 07:31 bad_request",
         "last_status": "bad_request"
       }
     },
@@ -143,15 +134,6 @@
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
         "last_status": "catalog_only"
-      },
-      "deepseek/deepseek-v4-pro-0813-byteplus": {
-        "context": 1048576,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-04 01:40:24",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "missing",
-        "last_fail": "2026-12-12 09:00 missing"
       }
     },
     "SILICONFLOW_KEY": {
@@ -167,52 +149,55 @@
         "context": 32768,
         "basis": "确认免费",
         "adopted_at": "2026-10-01 19:07:47",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "auth_error",
-        "last_fail": "2026-12-12 09:00 auth_error"
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "THUDM/GLM-4-9B-0414": {
         "context": 32768,
         "basis": "确认免费",
         "adopted_at": "2026-10-01 19:07:47",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "auth_error",
-        "last_fail": "2026-12-12 09:00 auth_error"
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "tencent/Hunyuan-MT-7B": {
         "context": 32768,
         "basis": "确认免费",
         "adopted_at": "2026-10-01 19:07:47",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "auth_error",
-        "last_fail": "2026-12-12 09:00 auth_error"
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "zai-org/GLM-5.3-Flash": {
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-10-09 22:48:08",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "auth_error",
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "deepseek-ai/DeepSeek-V4.1-Flash": {
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-10-15 20:58:12",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "auth_error",
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "Qwen/Qwen2.5-72B-Instruct-128K": {
         "context": 131072,
         "basis": "确认免费",
         "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 0,
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "auth_error",
+        "last_fail": "2026-12-13 07:31 auth_error"
       },
       "Qwen/Qwen3-32B": {
         "context": 131072,
@@ -262,13 +247,13 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "OpenMOSS-Team/MOSS-Image": {
+      "XingChenAGI/XingChenGSR-V1.0": {
         "context": "",
         "basis": "确认免费",
-        "adopted_at": "2026-12-11 15:52:41",
-        "fail_streak": 2,
+        "adopted_at": "2026-12-13 07:31:36",
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-12 09:00 bad_request",
+        "last_fail": "2026-12-13 07:31 bad_request",
         "last_status": "bad_request"
       }
     }
