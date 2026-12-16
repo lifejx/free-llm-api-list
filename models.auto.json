@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 1 个，剔除 3 个",
-  "updated_at": "2026-12-16 11:20:41",
+  "last_action": "本轮新纳入 3 个，剔除 5 个",
+  "updated_at": "2026-12-17 02:32:53",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -128,9 +128,18 @@
         "context": 100000,
         "basis": "确认免费",
         "adopted_at": "2026-12-16 11:20:17",
+        "fail_streak": 2,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-17 02:32 bad_request",
+        "last_status": "bad_request"
+      },
+      "scaledown/toolcall:free": {
+        "context": 1000000,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-17 02:32:34",
         "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-16 11:20 bad_request",
+        "last_fail": "2026-12-17 02:32 bad_request",
         "last_status": "bad_request"
       }
     },
@@ -169,68 +178,41 @@
         "note": "自动发现（确认免费）",
         "last_status": "ok"
       },
-      "Qwen/Qwen3.5-35B-A3B": {
-        "context": 262144,
-        "basis": "确认免费",
-        "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "auth_error",
-        "last_fail": "2026-12-16 11:20 auth_error"
-      },
-      "THUDM/GLM-4-32B-0414": {
-        "context": 32768,
-        "basis": "确认免费",
-        "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "auth_error",
-        "last_fail": "2026-12-16 11:20 auth_error"
-      },
-      "deepseek-ai/DeepSeek-R1": {
-        "context": 163840,
-        "basis": "确认免费",
-        "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "auth_error",
-        "last_fail": "2026-12-16 11:20 auth_error"
-      },
       "moonshotai/Kimi-K2.7-Code": {
         "context": 262144,
         "basis": "确认免费",
         "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "auth_error",
-        "last_fail": "2026-12-16 11:20 auth_error"
+        "last_fail": "2026-12-17 02:32 auth_error"
       },
       "zai-org/GLM-5.3": {
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-11-27 01:58:57",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
         "last_status": "auth_error",
-        "last_fail": "2026-12-16 11:20 auth_error"
+        "last_fail": "2026-12-17 02:32 auth_error"
       },
-      "Qwen/Qwen2.5-72B-Instruct-128K": {
-        "context": 131072,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-15 12:16:37",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-16 11:20 auth_error",
-        "last_status": "auth_error"
-      },
-      "XingChenAGI/XingChenGSR-V1.0": {
+      "OpenMOSS-Team/MOSS-Image": {
         "context": "",
         "basis": "确认免费",
-        "adopted_at": "2026-12-15 12:16:37",
-        "fail_streak": 2,
+        "adopted_at": "2026-12-17 02:32:34",
+        "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-16 11:20 bad_request",
-        "last_status": "bad_request"
+        "last_fail": "2026-12-17 02:32 auth_error",
+        "last_status": "auth_error"
+      },
+      "THUDM/GLM-4-9B-0414": {
+        "context": 32768,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-17 02:32:34",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-17 02:32 auth_error",
+        "last_status": "auth_error"
       }
     }
   }
