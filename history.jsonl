@@ -202,3 +202,4 @@
 {"at":"2026-12-18 11:18:28","ok":13,"catalog_only":5,"total":101,"adopted":5,"dropped":5,"changes":[{"provider":"OpenRouter","env":"OPENROUTER_KEY","model":"meta/muse-ember-1.1:free","from":"ok","to":"not_found"}]}
 {"at":"2026-12-18 22:31:29","ok":13,"catalog_only":5,"total":100,"adopted":4,"dropped":3,"changes":[]}
 {"at":"2026-12-19 04:14:18","ok":13,"catalog_only":5,"total":100,"adopted":3,"dropped":6,"changes":[]}
+{"at":"2026-12-19 11:12:07","ok":14,"catalog_only":5,"total":99,"adopted":5,"dropped":4,"changes":[{"provider":"魔搭 ModelScope","env":"MODELSCOPE_KEY","model":"ZhipuAI/GLM-4.7-Flash","from":"rate_limited","to":"ok"}]}
