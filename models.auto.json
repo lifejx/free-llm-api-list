@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 4 个，剔除 3 个",
-  "updated_at": "2026-12-20 21:57:15",
+  "last_action": "本轮新纳入 3 个，剔除 5 个",
+  "updated_at": "2026-12-21 03:42:26",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -128,9 +128,18 @@
         "context": 100000,
         "basis": "确认免费",
         "adopted_at": "2026-12-20 21:56:52",
+        "fail_streak": 2,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-21 03:42 bad_request",
+        "last_status": "bad_request"
+      },
+      "scaledown/toolcall:free": {
+        "context": 1000000,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-21 03:42:04",
         "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 bad_request",
+        "last_fail": "2026-12-21 03:42 bad_request",
         "last_status": "bad_request"
       }
     },
@@ -153,76 +162,49 @@
       }
     },
     "SILICONFLOW_KEY": {
-      "Qwen/Qwen2.5-72B-Instruct-128K": {
-        "context": 131072,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-20 10:55:29",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
-        "last_status": "auth_error"
-      },
-      "Qwen/Qwen3.5-35B-A3B": {
-        "context": 262144,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-20 10:55:29",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
-        "last_status": "auth_error"
-      },
-      "THUDM/GLM-4-32B-0414": {
-        "context": 32768,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-20 10:55:29",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
-        "last_status": "auth_error"
-      },
-      "XingChenAGI/XingChenGSR-V1.0": {
-        "context": "",
-        "basis": "确认免费",
-        "adopted_at": "2026-12-20 10:55:29",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
-        "last_status": "auth_error"
-      },
-      "deepseek-ai/DeepSeek-R1": {
-        "context": 163840,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-20 10:55:29",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
-        "last_status": "auth_error"
-      },
       "Qwen/Qwen3-32B": {
         "context": 131072,
         "basis": "确认免费",
         "adopted_at": "2026-12-20 21:56:52",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
+        "last_fail": "2026-12-21 03:42 auth_error",
         "last_status": "auth_error"
       },
       "moonshotai/Kimi-K2.7-Code": {
         "context": 262144,
         "basis": "确认免费",
         "adopted_at": "2026-12-20 21:56:52",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
+        "last_fail": "2026-12-21 03:42 auth_error",
         "last_status": "auth_error"
       },
       "zai-org/GLM-5.3": {
         "context": 1048576,
         "basis": "确认免费",
         "adopted_at": "2026-12-20 21:56:52",
+        "fail_streak": 2,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-21 03:42 auth_error",
+        "last_status": "auth_error"
+      },
+      "OpenMOSS-Team/MOSS-Image": {
+        "context": "",
+        "basis": "确认免费",
+        "adopted_at": "2026-12-21 03:42:04",
         "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-20 21:57 auth_error",
+        "last_fail": "2026-12-21 03:42 auth_error",
+        "last_status": "auth_error"
+      },
+      "THUDM/GLM-4-9B-0414": {
+        "context": 32768,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-21 03:42:04",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-21 03:42 auth_error",
         "last_status": "auth_error"
       }
     }
