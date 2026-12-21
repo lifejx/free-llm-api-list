@@ -208,3 +208,4 @@
 {"at":"2026-12-20 10:55:29","ok":13,"catalog_only":5,"total":100,"adopted":5,"dropped":4,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4.7-flash","from":"ok","to":"rate_limited"}]}
 {"at":"2026-12-20 21:56:52","ok":13,"catalog_only":5,"total":100,"adopted":4,"dropped":3,"changes":[]}
 {"at":"2026-12-21 03:42:04","ok":14,"catalog_only":5,"total":100,"adopted":3,"dropped":5,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4.7-flash","from":"rate_limited","to":"ok"}]}
+{"at":"2026-12-21 11:15:10","ok":12,"catalog_only":5,"total":100,"adopted":5,"dropped":4,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4.7-flash","from":"ok","to":"rate_limited"},{"provider":"OpenRouter","env":"OPENROUTER_KEY","model":"nvidia/nemotron-3-ultra-550b-a55b:free","from":"ok","to":"bad_request"}]}
