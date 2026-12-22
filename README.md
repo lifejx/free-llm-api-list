@@ -35,9 +35,9 @@
 
 ---
 
-- **最后更新**：2026-12-22 12:55:38 (北京时间 UTC+8)
-- **本次耗时**：17.7 秒　|　**巡检频率**：`0 */8 * * *`
-- **实测可用**：**12 / 100**（未配密钥但目录已确认存在 🔵 5 个）　|　**已配置平台**：6 / 24
+- **最后更新**：2026-12-22 23:26:14 (北京时间 UTC+8)
+- **本次耗时**：25.7 秒　|　**巡检频率**：`0 */8 * * *`
+- **实测可用**：**14 / 101**（未配密钥但目录已确认存在 🔵 5 个）　|　**已配置平台**：6 / 24
 - **接口探活**：23 个平台已探活（🟢 在线 21，❌ 失效 0，📡 不通 0）　|　**可读目录**：9 个平台（其中 3 个无需密钥）
 
 > 这套清单是**自己维护自己**的：平台接口死活靠「匿名探活」（用一个无效密钥试，
@@ -46,10 +46,10 @@
 
 | 状态 | 数量 | 说明 |
 | --- | ---: | --- |
-| ✅ 正常可用 | 12 | 用你的密钥实测返回 200 |
+| ✅ 正常可用 | 14 | 用你的密钥实测返回 200 |
 | 🔵 目录已确认 | 5 | 未配密钥，但平台公开目录中确认该模型存在 |
 | ⚠️ 限流/额度耗尽 | 13 | 返回 429 或提示配额/余额不足 |
-| 🟠 请求被拒 | 8 | 返回 400，参数或模型不被支持 |
+| 🟠 请求被拒 | 7 | 返回 400，参数或模型不被支持 |
 | 🔑 密钥失效/无权限 | 14 | 返回 401/403，密钥无效或权限变更 |
 | ⚪ 目录中已消失 | 7 | 公开目录里查不到它了，疑似已下架 |
 | ❌ 模型已下架 | 2 | 返回 404，模型 ID 不存在 |
@@ -74,7 +74,8 @@
 
 | 平台 | 模型 | 变化 |
 | --- | --- | --- |
-| 魔搭 ModelScope | `ZhipuAI/GLM-4.7-Flash` | ✅ 正常可用 → ⚠️ 限流/额度耗尽 |
+| OpenRouter | `nvidia/nemotron-3-ultra-550b-a55b:free` | 🟠 请求被拒 → ✅ 正常可用 |
+| OpenRouter | `particle-ai/particle-1:free` | new → ✅ 正常可用 |
 
 ## 平台总览
 
@@ -93,7 +94,7 @@
 | 阶跃星辰 StepFun | 🟢 接口在线 | ⏭️ 无法判断 0/1 | 长期免费 | 🟢 容易 | `STEPFUN_KEY` | - | [控制台](https://platform.stepfun.com/interface-key) |
 | 零一万物 Yi | 🟠 接口异常 | ⏭️ 无法判断 0/2 | 未知 | ⛔ 不可用 | `YI_KEY` | - | [控制台](https://platform.lingyiwanwu.com/apikeys) |
 | 百川智能 Baichuan | 🟢 接口在线 | ⏭️ 无法判断 0/2 | 一次性赠送 | 🟢 容易 | `BAICHUAN_KEY` | - | [控制台](https://platform.baichuan-ai.com/console/apikey) |
-| OpenRouter | 🟢 接口在线 | ✅ 正常可用 8/17 | 长期免费 | 🟡 要点技巧 | `OPENROUTER_KEY` | 456 | [控制台](https://openrouter.ai/keys) |
+| OpenRouter | 🟢 接口在线 | ✅ 正常可用 10/18 | 长期免费 | 🟡 要点技巧 | `OPENROUTER_KEY` | 457 | [控制台](https://openrouter.ai/keys) |
 | Groq | 🟢 接口在线 | ⏭️ 无法判断 0/3 | 长期免费 | 🟠 较难 | `GROQ_KEY` | - | [控制台](https://console.groq.com/keys) |
 | Google Gemini | 🟢 接口在线 | ⏭️ 无法判断 0/4 | 长期免费 | ⛔ 不可用 | `GEMINI_KEY` | - | [控制台](https://aistudio.google.com/app/apikey) |
 | Cerebras | 🟢 接口在线 | ⏭️ 无法判断 0/2 | 一次性赠送 | ⛔ 不可用 | `CEREBRAS_KEY` | - | [控制台](https://cloud.cerebras.ai/) |
@@ -222,24 +223,26 @@
 
 > 当前自动纳入模式：**safe**（`safe` = 只收机器确证免费的；`aggressive` = 名字像的也收；`off` = 只记候选）
 
-### 本轮自动纳入 3 个模型
+### 本轮自动纳入 7 个模型
 
 | 平台 | 模型 | 依据 | 上下文 |
 | --- | --- | --- | ---: |
-| 硅基流动 SiliconFlow | `OpenMOSS-Team/MOSS-Image` | 确认免费 |  |
-| 硅基流动 SiliconFlow | `THUDM/GLM-4-9B-0414` | 确认免费 | 32K |
-| OpenRouter | `scaledown/toolcall:free` | 确认免费 | 1M |
+| 硅基流动 SiliconFlow | `Qwen/Qwen2.5-72B-Instruct-128K` | 确认免费 | 131K |
+| 硅基流动 SiliconFlow | `Qwen/Qwen3.5-35B-A3B` | 确认免费 | 262K |
+| 硅基流动 SiliconFlow | `THUDM/GLM-4-32B-0414` | 确认免费 | 32K |
+| 硅基流动 SiliconFlow | `XingChenAGI/XingChenGSR-V1.0` | 确认免费 |  |
+| 硅基流动 SiliconFlow | `deepseek-ai/DeepSeek-R1` | 确认免费 | 163K |
+| OpenRouter | `nvidia/nemotron-3-ultra-550b-a55b:free` | 确认免费 | 1M |
+| OpenRouter | `particle-ai/particle-1:free` | 确认免费 | 1M |
 
-### 本轮自动剔除 6 个模型
+### 本轮自动剔除 4 个模型
 
 | 平台 | 模型 | 原因 |
 | --- | --- | --- |
-| SILICONFLOW_KEY | `Qwen/Qwen2.5-72B-Instruct-128K` | 连续 3 轮实测失败（最近：auth_error） |
-| SILICONFLOW_KEY | `Qwen/Qwen3.5-35B-A3B` | 连续 3 轮实测失败（最近：auth_error） |
-| SILICONFLOW_KEY | `THUDM/GLM-4-32B-0414` | 连续 3 轮实测失败（最近：auth_error） |
-| SILICONFLOW_KEY | `XingChenAGI/XingChenGSR-V1.0` | 连续 3 轮实测失败（最近：auth_error） |
-| SILICONFLOW_KEY | `deepseek-ai/DeepSeek-R1` | 连续 3 轮实测失败（最近：auth_error） |
-| OPENROUTER_KEY | `nvidia/nemotron-3-ultra-550b-a55b:free` | 连续 3 轮实测失败（最近：bad_request） |
+| SILICONFLOW_KEY | `Qwen/Qwen3-32B` | 连续 3 轮实测失败（最近：auth_error） |
+| SILICONFLOW_KEY | `sensenova/SenseNova-U1.6-8B-MoT` | 连续 3 轮实测失败（最近：auth_error） |
+| SILICONFLOW_KEY | `zai-org/GLM-5.3` | 连续 3 轮实测失败（最近：auth_error） |
+| OPENROUTER_KEY | `scaledown/toolcall-fast:free` | 连续 3 轮实测失败（最近：bad_request） |
 
 ### 候选（未自动纳入，共 45 个）
 
@@ -288,8 +291,8 @@
 
 | 来源 | 模型数 | 本轮变化 |
 | --- | ---: | --- |
-| Cline 模型目录 | 377 | ➕ 2 个：`anthropic/claude-opus-5.6`、`anthropic/claude-sonnet-5.6` |
-| HuggingFace Router 目录 | 110 | ➕ 2 个：`CohereLabs/c4ai-command-r-08-2024`、`deepseek-ai/DeepSeek-V3-0324` |
+| Cline 模型目录 | 377 | 无变化 |
+| HuggingFace Router 目录 | 106 | ➖ 4 个：`CohereLabs/c4ai-command-r-08-2024`、`mistralai/Mistral-Large-4-1T-A52B`、`mistralai/NemoChonk-Flash-422B-A24B-Preview` |
 | 社区免费清单 (jtig37) | 21 | 无变化 |
 
 > Cline 模型目录：Cline 用量计费通道的目录；实测与 OpenRouter 一致（464 个），用来交叉验证
@@ -302,12 +305,11 @@
 
 | 页面 | 变更时间 | 链接 |
 | --- | --- | --- |
-| OpenRouter 限流 | 2026-12-22 12:55 | [打开](https://openrouter.ai/docs/api_reference/limits) |
-| Cerebras 限流 | 2026-12-22 12:55 | [打开](https://inference-docs.cerebras.ai/support/rate-limits) |
-| SambaNova 限流 | 2026-12-22 12:55 | [打开](https://docs.sambanova.ai/docs/en/models/rate-limits) |
-| 智谱限流 | 2026-12-22 12:55 | [打开](https://docs.bigmodel.cn/cn/api/rate-limit) |
-| 智谱价格 | 2026-12-22 12:55 | [打开](https://docs.bigmodel.cn/cn/guide/start/pricing) |
-| Kimi 限流 | 2026-12-22 12:55 | [打开](https://platform.kimi.com/docs/pricing/limits) |
+| OpenRouter 限流 | 2026-12-22 23:26 | [打开](https://openrouter.ai/docs/api_reference/limits) |
+| SambaNova 限流 | 2026-12-22 23:26 | [打开](https://docs.sambanova.ai/docs/en/models/rate-limits) |
+| 智谱限流 | 2026-12-22 23:26 | [打开](https://docs.bigmodel.cn/cn/api/rate-limit) |
+| 智谱价格 | 2026-12-22 23:26 | [打开](https://docs.bigmodel.cn/cn/guide/start/pricing) |
+| Kimi 限流 | 2026-12-22 23:26 | [打开](https://platform.kimi.com/docs/pricing/limits) |
 
 > 有 1 个页面本轮抓取失败（阶跃星辰定价），不影响其他检测。
 
@@ -315,30 +317,30 @@
 
 ## 可用性时间线（自动累积）
 
-已累积 **220** 次巡检（2026-09-30 19:57 起）。这一节是为了回答文档回答不了的问题：**哪个平台在哪个时段容易被限流**。
+已累积 **221** 次巡检（2026-09-30 19:57 起）。这一节是为了回答文档回答不了的问题：**哪个平台在哪个时段容易被限流**。
 
 | 平台 | 巡检轮次 | 实测成功累计 | 限流(429)累计 | 探活异常 | 最容易限流的时段 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| OpenRouter | 217 | 2086 | 794 | 0 | 11:00 前后 |
-| 火山方舟 Volcengine Ark | 217 | 167 | 326 | 1 | 13:00 前后 |
-| 智谱 AI (BigModel) | 217 | 643 | 155 | 0 | 11:00 前后 |
-| 月之暗面 Kimi | 218 | 0 | 107 | 0 | 04:00 前后 |
-| 硅基流动 SiliconFlow | 217 | 2017 | 30 | 0 | 23:00 前后 |
-| 魔搭 ModelScope | 219 | 141 | 29 | 0 | 11:00 前后 |
+| OpenRouter | 218 | 2096 | 799 | 0 | 11:00 前后 |
+| 火山方舟 Volcengine Ark | 218 | 167 | 332 | 1 | 13:00 前后 |
+| 智谱 AI (BigModel) | 218 | 646 | 156 | 0 | 11:00 前后 |
+| 月之暗面 Kimi | 219 | 0 | 107 | 0 | 04:00 前后 |
+| 硅基流动 SiliconFlow | 218 | 2017 | 30 | 0 | 23:00 前后 |
+| 魔搭 ModelScope | 220 | 142 | 30 | 0 | 11:00 前后 |
 | CHUTES_KEY | 2 | 0 | 0 | 0 | - |
-| Cerebras | 217 | 0 | 0 | 0 | - |
-| Cloudflare Workers AI | 217 | 0 | 0 | 0 | - |
+| Cerebras | 218 | 0 | 0 | 0 | - |
+| Cloudflare Workers AI | 218 | 0 | 0 | 0 | - |
 | DEEPSEEK_KEY | 2 | 0 | 0 | 0 | - |
 | GITHUB_MODELS_TOKEN | 2 | 0 | 0 | 2 | - |
-| Google Gemini | 217 | 0 | 0 | 0 | - |
-| Groq | 217 | 0 | 0 | 0 | - |
+| Google Gemini | 218 | 0 | 0 | 0 | - |
+| Groq | 218 | 0 | 0 | 0 | - |
 | HYPERBOLIC_KEY | 2 | 0 | 0 | 2 | - |
-| MiniMax | 217 | 0 | 0 | 0 | - |
-| Mistral AI | 217 | 0 | 0 | 0 | - |
-| NVIDIA NIM | 217 | 0 | 0 | 70 | - |
-| Nebius Token Factory | 217 | 0 | 0 | 0 | - |
-| Novita AI | 217 | 0 | 0 | 0 | - |
-| SambaNova (SambaCloud) | 217 | 0 | 0 | 1 | - |
+| MiniMax | 218 | 0 | 0 | 0 | - |
+| Mistral AI | 218 | 0 | 0 | 0 | - |
+| NVIDIA NIM | 218 | 0 | 0 | 71 | - |
+| Nebius Token Factory | 218 | 0 | 0 | 0 | - |
+| Novita AI | 218 | 0 | 0 | 0 | - |
+| SambaNova (SambaCloud) | 218 | 0 | 0 | 1 | - |
 
 > **没配密钥的平台，限流列会一直是 0** —— 429 只有真正调用时才会出现，
 > 匿名探活看不到它。想让这一节有数据，配一个密钥就行。
@@ -346,7 +348,7 @@
 
 ## 模型明细
 
-### 🔧 单次工具调用测试通过的免费模型（10 个）
+### 🔧 单次工具调用测试通过的免费模型（11 个）
 
 **注意：通过这项测试 ≠ 能驱动 agent。** 它只证明模型「会在被问天气时吐出 `tool_calls`」——这是一道最低门槛的能力筛查。2026-10-01/02 两轮真实场景实测（DSH / Cline / Roo Code，几万 token 系统提示词 + 多轮工具循环）：下表中所有免费模型**全部跑不动**，典型表现是输出格式跑偏、中途吐空、被限速截断。
 
@@ -364,55 +366,56 @@
 | OpenRouter | `liquid/lfm-3-1.7b:free` | 262K |
 | OpenRouter | `recursive/flint-v1.1:free` | 262K |
 | OpenRouter | `~recursive/flint-latest:free` | 262K |
+| OpenRouter | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M |
 
 > 判定方法：带 `tools` + `tool_choice=required` 发真实请求，返回里必须带原生 `tool_calls`。`〽️ 收参不吐调用` 和 `— 不支持工具` 的模型连单次调用都过不了；
 > 🔧 的模型过了单次调用，但 2026-10-02 实测在 Cline / Roo / DSH 真实任务里依然全部失败。
 
 | 平台 | 模型 ID | 来源 | 上下文 | 状态 | 工具调用 | HTTP | 延迟 | 备注 |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | --- |
-| 智谱 AI (BigModel) | `glm-4.7-flash` | 人工登记 | 200K | ⚠️ 限流/额度耗尽 | 未测 | 429 | 48323 ms | 您的账户已达到速率限制，请您控制请求频率（轮换中，沿用上轮结果） |
-| 智谱 AI (BigModel) | `glm-4-flash-250414` | 人工登记 | 128K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 443 ms |  |
+| 智谱 AI (BigModel) | `glm-4.7-flash` | 人工登记 | 200K | ⚠️ 限流/额度耗尽 | 未测 | 429 | 338 ms | 该模型当前访问量过大，请您稍后再试 |
+| 智谱 AI (BigModel) | `glm-4-flash-250414` | 人工登记 | 128K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 489 ms |  |
 | 智谱 AI (BigModel) | `glm-z1-flash` | 人工登记 | 128K | ✅ 正常可用 | 〽️ 收参不吐调用 | 200 | 430 ms |  |
-| 智谱 AI (BigModel) | `glm-4v-flash` | 人工登记 | 16K | ✅ 正常可用 | 未测 | 200 | 437 ms |  |
-| 月之暗面 Kimi | `kimi-k3` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 953 ms | invalid temperature: only 1 is allowed for this model |
-| 月之暗面 Kimi | `kimi-k2.5` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 952 ms | invalid temperature: only 1 is allowed for this model |
-| 月之暗面 Kimi | `kimi-k2.7-code` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 937 ms | invalid temperature: only 1 is allowed for this model |
+| 智谱 AI (BigModel) | `glm-4v-flash` | 人工登记 | 16K | ✅ 正常可用 | 未测 | 200 | 437 ms | （轮换中，沿用上轮结果） |
+| 月之暗面 Kimi | `kimi-k3` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1077 ms | invalid temperature: only 1 is allowed for this model |
+| 月之暗面 Kimi | `kimi-k2.5` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1071 ms | invalid temperature: only 1 is allowed for this model |
+| 月之暗面 Kimi | `kimi-k2.7-code` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1077 ms | invalid temperature: only 1 is allowed for this model |
 | 阿里云百炼 DashScope | `qwen3.8-max` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 DASHSCOPE_KEY |
 | 阿里云百炼 DashScope | `qwen3.8-flash` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 DASHSCOPE_KEY |
 | 阿里云百炼 DashScope | `qwen-plus` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 DASHSCOPE_KEY |
 | 阿里云百炼 DashScope | `qwen-turbo` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 DASHSCOPE_KEY |
 | 阿里云百炼 DashScope | `qwen-long` | 人工登记 | 10M | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 DASHSCOPE_KEY |
-| 硅基流动 SiliconFlow | `Qwen/Qwen3-8B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 526 ms | Token is invalid. |
-| 硅基流动 SiliconFlow | `Qwen/Qwen3.5-4B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 519 ms | Token is invalid. |
-| 硅基流动 SiliconFlow | `deepseek-ai/DeepSeek-R1-0528-Qwen3-8B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 581 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `THUDM/GLM-Z1-9B-0414` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 579 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `Qwen/Qwen3-8B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 526 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `Qwen/Qwen3.5-4B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 519 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `deepseek-ai/DeepSeek-R1-0528-Qwen3-8B` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 471 ms | Token is invalid. |
+| 硅基流动 SiliconFlow | `THUDM/GLM-Z1-9B-0414` | 人工登记 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 469 ms | Token is invalid. |
+| 硅基流动 SiliconFlow | `Qwen/Qwen3-32B` | 自动发现 | 131K | 🔑 密钥失效/无权限 | 未测 | 401 | 471 ms | Token is invalid. |
+| 硅基流动 SiliconFlow | `sensenova/SenseNova-U1.6-8B-MoT` | 自动发现 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 575 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `zai-org/GLM-5.3` | 自动发现 | 1M | 🔑 密钥失效/无权限 | 未测 | 401 | 650 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `OpenMOSS-Team/MOSS-Image` | 自动发现 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 487 ms | Token is invalid.（轮换中，沿用上轮结果） |
+| 硅基流动 SiliconFlow | `THUDM/GLM-4-9B-0414` | 自动发现 | 32K | 🔑 密钥失效/无权限 | 未测 | 401 | 529 ms | Token is invalid.（轮换中，沿用上轮结果） |
 | 硅基流动 SiliconFlow | `Qwen/Qwen2.5-72B-Instruct-128K` | 自动发现 | 131K | 🔑 密钥失效/无权限 | 未测 | 401 | 502 ms | Token is invalid.（轮换中，沿用上轮结果） |
 | 硅基流动 SiliconFlow | `Qwen/Qwen3.5-35B-A3B` | 自动发现 | 262K | 🔑 密钥失效/无权限 | 未测 | 401 | 577 ms | Token is invalid.（轮换中，沿用上轮结果） |
 | 硅基流动 SiliconFlow | `THUDM/GLM-4-32B-0414` | 自动发现 | 32K | 🔑 密钥失效/无权限 | 未测 | 401 | 573 ms | Token is invalid.（轮换中，沿用上轮结果） |
 | 硅基流动 SiliconFlow | `XingChenAGI/XingChenGSR-V1.0` | 自动发现 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 650 ms | Token is invalid.（轮换中，沿用上轮结果） |
 | 硅基流动 SiliconFlow | `deepseek-ai/DeepSeek-R1` | 自动发现 | 163K | 🔑 密钥失效/无权限 | 未测 | 401 | 644 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `Qwen/Qwen3-32B` | 自动发现 | 131K | 🔑 密钥失效/无权限 | 未测 | 401 | 671 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `sensenova/SenseNova-U1.6-8B-MoT` | 自动发现 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 575 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `zai-org/GLM-5.3` | 自动发现 | 1M | 🔑 密钥失效/无权限 | 未测 | 401 | 650 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `OpenMOSS-Team/MOSS-Image` | 自动发现 |  | 🔑 密钥失效/无权限 | 未测 | 401 | 487 ms | Token is invalid.（轮换中，沿用上轮结果） |
-| 硅基流动 SiliconFlow | `THUDM/GLM-4-9B-0414` | 自动发现 | 32K | 🔑 密钥失效/无权限 | 未测 | 401 | 529 ms | Token is invalid. |
-| 魔搭 ModelScope | `Qwen/Qwen3.8-27B` | 人工登记 |  | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 2458 ms | （轮换中，沿用上轮结果） |
-| 魔搭 ModelScope | `deepseek-ai/DeepSeek-V4.1-Flash` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1405 ms | Model id : deepseek-ai/DeepSeek-V4.1-Flash , has no provider supported |
-| 魔搭 ModelScope | `ZhipuAI/GLM-4.7-Flash` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 429 | 1495 ms | 您的账户已达到速率限制，请您控制请求频率 |
-| 魔搭 ModelScope | `stepfun-ai/Step-3.7-Flash` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1115 ms | Model id : stepfun-ai/Step-3.7-Flash , has no provider supported |
+| 魔搭 ModelScope | `Qwen/Qwen3.8-27B` | 人工登记 |  | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 6965 ms |  |
+| 魔搭 ModelScope | `deepseek-ai/DeepSeek-V4.1-Flash` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 786 ms | Model id : deepseek-ai/DeepSeek-V4.1-Flash , has no provider supported |
+| 魔搭 ModelScope | `ZhipuAI/GLM-4.7-Flash` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 429 | 819 ms | 您的账户已达到速率限制，请您控制请求频率 |
+| 魔搭 ModelScope | `stepfun-ai/Step-3.7-Flash` | 人工登记 |  | 🟠 请求被拒 | 未测 | 400 | 1115 ms | Model id : stepfun-ai/Step-3.7-Flash , has no provider supported（轮换中，沿用上轮结果） |
 | 腾讯混元 / TokenHub | `hy4-preview` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 HUNYUAN_KEY |
 | 腾讯混元 / TokenHub | `hy3-preview` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 HUNYUAN_KEY |
 | 百度千帆 Qianfan | `ERNIE-4.5-Turbo-128K` | 人工登记 | 131K | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 QIANFAN_KEY |
 | 百度千帆 Qianfan | `ERNIE-4.5-Turbo-32K` | 人工登记 | 32K | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 QIANFAN_KEY |
 | 百度千帆 Qianfan | `DeepSeek-R1` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 QIANFAN_KEY |
 | 百度千帆 Qianfan | `Kimi-K2-Instruct` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 QIANFAN_KEY |
-| 火山方舟 Volcengine Ark | `doubao-seed-2-1-pro-260628` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 1561 ms | The request failed because your account has an overdue balance. Request id: 0217979153535965c53bb980d0b91addac92a88f9eb9598a928c1 |
-| 火山方舟 Volcengine Ark | `doubao-seed-2-1-lite-260915` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 881 ms | The request failed because your account has an overdue balance. Request id: 021797915353113fcb32ededa8f2abcad5bfef4fa311b1daaed83 |
-| 火山方舟 Volcengine Ark | `doubao-seed-2-1-turbo-260628` | 人工登记 |  | ❌ 模型已下架 | 未测 | 404 | 748 ms | Your account 2125452539 has not activated the model doubao-seed-2-1-turbo-260628. Please activate the model service in the Ark Console. Request id: 021797822922718cf23db4d38572816…（轮换中，沿用上轮结果） |
-| 火山方舟 Volcengine Ark | `doubao-seed-2-1-pro-260915` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 1332 ms | The request failed because your account has an overdue balance. Request id: 021797873917301d28416ab7b3d3ce89f7e2f5da5e32b729ff49a（轮换中，沿用上轮结果） |
-| 火山方舟 Volcengine Ark | `deepseek-v4-1-flash-261017` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 948 ms | The request failed because your account has an overdue balance. Request id: 021797873917701a633002a7421b089fd65550b3782d5512e7e23（轮换中，沿用上轮结果） |
+| 火山方舟 Volcengine Ark | `doubao-seed-2-1-pro-260628` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 1561 ms | The request failed because your account has an overdue balance. Request id: 0217979153535965c53bb980d0b91addac92a88f9eb9598a928c1（轮换中，沿用上轮结果） |
+| 火山方舟 Volcengine Ark | `doubao-seed-2-1-lite-260915` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 881 ms | The request failed because your account has an overdue balance. Request id: 021797915353113fcb32ededa8f2abcad5bfef4fa311b1daaed83（轮换中，沿用上轮结果） |
+| 火山方舟 Volcengine Ark | `doubao-seed-2-1-turbo-260628` | 人工登记 |  | ❌ 模型已下架 | 未测 | 404 | 1790 ms | Your account 2125452539 has not activated the model doubao-seed-2-1-turbo-260628. Please activate the model service in the Ark Console. Request id: 0217979531919922f7309b89ef4aa83… |
+| 火山方舟 Volcengine Ark | `doubao-seed-2-1-pro-260915` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 824 ms | The request failed because your account has an overdue balance. Request id: 02179795319118740d42680ebe1d66ebf48a14f17e8d4c7ccec5c |
+| 火山方舟 Volcengine Ark | `deepseek-v4-1-flash-261017` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 2595 ms | The request failed because your account has an overdue balance. Request id: 021797953192392340e160c71121bcc773a2f9b8185f656cfc3c2 |
 | 火山方舟 Volcengine Ark | `glm-5-3-flash-260828` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 948 ms | The request failed because your account has an overdue balance. Request id: 021797873918137e8da636536c29a57598fab12b973f8fda2050d（轮换中，沿用上轮结果） |
-| 火山方舟 Volcengine Ark | `kimi-k3-1-pro-261024` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 861 ms | The request failed because your account has an overdue balance. Request id: 0217979153534121f68012d5e32197dcd13836e1ef8c154d63ab5 |
+| 火山方舟 Volcengine Ark | `kimi-k3-1-pro-261024` | 人工登记 |  | ⚠️ 限流/额度耗尽 | 未测 | 403 | 861 ms | The request failed because your account has an overdue balance. Request id: 0217979153534121f68012d5e32197dcd13836e1ef8c154d63ab5（轮换中，沿用上轮结果） |
 | 讯飞星火 Spark | `lite` | 人工登记 | 8K | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 SPARK_KEY |
 | MiniMax | `MiniMax-M3` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 MINIMAX_KEY |
 | MiniMax | `MiniMax-M2.7` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 MINIMAX_KEY |
@@ -427,18 +430,19 @@
 | OpenRouter | `google/gemma-4-26b-a4b-it:free` | 自动发现 | 262K | ⚠️ 限流/额度耗尽 | 未测 | 429 | 195 ms | Provider returned error（轮换中，沿用上轮结果） |
 | OpenRouter | `google/gemma-4-31b-it:free` | 自动发现 | 262K | ⚠️ 限流/额度耗尽 | 未测 | 429 | 110 ms | Provider returned error（轮换中，沿用上轮结果） |
 | OpenRouter | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 自动发现 | 256K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 199 ms | （轮换中，沿用上轮结果） |
-| OpenRouter | `nvidia/nemotron-3-ultra-550b-a55b:free` | 自动发现 | 1M | 🟠 请求被拒 | 未测 | 400 | 233 ms | Provider returned error（轮换中，沿用上轮结果） |
 | OpenRouter | `nvidia/nemotron-3.5-lightning:free` | 自动发现 | 1M | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 317 ms | （轮换中，沿用上轮结果） |
 | OpenRouter | `inclusionai/ling-3.1-flash` | 自动发现 | 262K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 830 ms | （轮换中，沿用上轮结果） |
 | OpenRouter | `nvidia/nemotron-3.5-super-vl:free` | 自动发现 | 1M | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 1473 ms | （轮换中，沿用上轮结果） |
 | OpenRouter | `liquid/lfm-3-1.7b:free` | 自动发现 | 262K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 363 ms | （轮换中，沿用上轮结果） |
 | OpenRouter | `recursive/flint-v1.1:free` | 自动发现 | 262K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 389 ms | （轮换中，沿用上轮结果） |
-| OpenRouter | `~recursive/flint-latest:free` | 自动发现 | 262K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 716 ms |  |
-| OpenRouter | `z-ai/glm-5.3:free` | 自动发现 | 1M | ⚠️ 限流/额度耗尽 | 未测 | 429 | 489 ms | Provider returned error（Retry-After: 5 |
-| OpenRouter | `~z-ai/glm-latest:free` | 自动发现 | 1M | ⚠️ 限流/额度耗尽 | 未测 | 429 | 504 ms | Provider returned error（Retry-After: 5 |
+| OpenRouter | `~recursive/flint-latest:free` | 自动发现 | 262K | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 716 ms | （轮换中，沿用上轮结果） |
+| OpenRouter | `z-ai/glm-5.3:free` | 自动发现 | 1M | ⚠️ 限流/额度耗尽 | 未测 | 429 | 489 ms | Provider returned error（Retry-After: 5（轮换中，沿用上轮结果） |
+| OpenRouter | `~z-ai/glm-latest:free` | 自动发现 | 1M | ⚠️ 限流/额度耗尽 | 未测 | 429 | 504 ms | Provider returned error（Retry-After: 5（轮换中，沿用上轮结果） |
 | OpenRouter | `prime-intellect/intellect-4:free` | 自动发现 | 1M | ⚠️ 限流/额度耗尽 | 未测 | 429 | 111 ms | Provider returned error（Retry-After: 1（轮换中，沿用上轮结果） |
 | OpenRouter | `scaledown/toolcall-fast:free` | 自动发现 | 100K | 🟠 请求被拒 | 未测 | 400 | 101 ms | The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice（轮换中，沿用上轮结果） |
-| OpenRouter | `scaledown/toolcall:free` | 自动发现 | 1M | 🟠 请求被拒 | 未测 | 400 | 73 ms | The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice（轮换中，沿用上轮结果） |
+| OpenRouter | `scaledown/toolcall:free` | 自动发现 | 1M | 🟠 请求被拒 | 未测 | 400 | 182 ms | The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice |
+| OpenRouter | `nvidia/nemotron-3-ultra-550b-a55b:free` | 自动发现 | 1M | ✅ 正常可用 | 🔧 原生工具调用 | 200 | 461 ms |  |
+| OpenRouter | `particle-ai/particle-1:free` | 自动发现 | 1M | ✅ 正常可用 | 未测 | 200 | 285 ms |  |
 | Groq | `openai/gpt-oss-120b` | 人工登记 | 131K | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 GROQ_KEY |
 | Groq | `openai/gpt-oss-20b` | 人工登记 | 131K | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 GROQ_KEY |
 | Groq | `qwen/qwen3.8-27b` | 人工登记 |  | ⏭️ 无法判断 | 未测 | - | - | 缺少环境变量 GROQ_KEY |
@@ -610,6 +614,7 @@ $env:ZHIPU_KEY="xxxx"; python update_list.py --only ZHIPU_KEY  # Windows PowerSh
 
 | 时间 | 可用模型 | 状态变化 |
 | --- | ---: | ---: |
+| 2026-12-22 12:55:38 | 12/100 | 1 |
 | 2026-12-22 01:25:00 | 13/100 | 2 |
 | 2026-12-21 11:15:10 | 12/100 | 2 |
 | 2026-12-21 03:42:04 | 14/100 | 1 |
@@ -619,7 +624,6 @@ $env:ZHIPU_KEY="xxxx"; python update_list.py --only ZHIPU_KEY  # Windows PowerSh
 | 2026-12-19 21:43:36 | 14/100 | 3 |
 | 2026-12-19 11:12:07 | 14/99 | 1 |
 | 2026-12-19 04:14:18 | 13/100 | 0 |
-| 2026-12-18 22:31:29 | 13/100 | 0 |
 
 完整记录见 `history.jsonl`。
 
