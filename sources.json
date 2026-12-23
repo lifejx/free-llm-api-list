@@ -3,7 +3,7 @@
     "https://api.cline.bot/api/v1/models": {
       "name": "Cline 模型目录",
       "count": 379,
-      "hash": "30761da9710b1401",
+      "hash": "fc39d898bfd9fc1c",
       "ids": [
         "@preset/cline-astra-opus10-20261114-azure-r1",
         "@preset/cline-fable52-opus10-20261114-vertex-global-r1",
@@ -119,6 +119,7 @@
         "google/gemini-nano-banana-2.1",
         "google/gemini-nano-banana-2.1:batch",
         "google/gemini-nano-banana-3",
+        "google/gemini-nano-banana-3:batch",
         "google/gemini-omni-1.1-flash",
         "google/gemini-omni-1.2-flash",
         "google/gemma-2-27b-it",
@@ -317,7 +318,6 @@
         "sao10k/l3-lunaris-8b",
         "scaledown/extract",
         "scaledown/summarize",
-        "scaledown/toolcall-fast",
         "scaledown/toolcall:free",
         "tencent/hy4",
         "tencent/hy4-flash",
@@ -386,13 +386,13 @@
         "~z-ai/glm-latest:tee"
       ],
       "free_pairs": {},
-      "checked_at": "2026-12-23 05:10",
+      "checked_at": "2026-12-23 12:06",
       "note": "Cline 用量计费通道的目录；实测与 OpenRouter 一致（464 个），用来交叉验证"
     },
     "https://router.huggingface.co/v1/models": {
       "name": "HuggingFace Router 目录",
-      "count": 107,
-      "hash": "4c043930e673ff49",
+      "count": 105,
+      "hash": "e554465acb6cc163",
       "ids": [
         "Amazon-FMR/Ergo",
         "ByteDance-Seed/UI-TARS-1.5-7B",
@@ -415,7 +415,6 @@
         "Qwen/Qwen3-14B",
         "Qwen/Qwen3-235B-A22B-Instruct-2507",
         "Qwen/Qwen3-30B-A3B",
-        "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "Qwen/Qwen3-32B",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "Qwen/Qwen3-Coder-480B-A35B-Instruct",
@@ -433,13 +432,13 @@
         "Qwen/Qwen3.8-2.4T-A95B",
         "Qwen/Qwen3.8-27B",
         "Qwen/Qwen4-35B-A3B",
-        "RadixArk/DaisyRose-27B",
         "RekaAI/reka-edge-2603",
         "Sao10K/L3-8B-Lunaris-v1",
         "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
         "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "deepseek-ai/DeepSeek-R1-0528",
+        "deepseek-ai/DeepSeek-V3",
         "deepseek-ai/DeepSeek-V3-0324",
         "deepseek-ai/DeepSeek-V3.1",
         "deepseek-ai/DeepSeek-V3.2",
@@ -489,7 +488,6 @@
         "reflection/Beam-1.0-501B-A23B",
         "tencent/Hy4",
         "tencent/Hy4-flash",
-        "thinkingmachines/Inkling",
         "thinkingmachines/Inkling-2-Mini",
         "thinkingmachines/Inkling-2-Small",
         "thinkingmachines/Inkling-Small",
@@ -503,7 +501,7 @@
         "zai-org/GLM-5.3-Flash"
       ],
       "free_pairs": {},
-      "checked_at": "2026-12-23 05:10",
+      "checked_at": "2026-12-23 12:06",
       "note": "HF 聚合 15+ 家供应商的实时路由目录，匿名即可读，每个「模型×供应商」组合自带定价、supports_tools、上下文。is_free 或定价 0/0 的 live 组合记为「0 元组合」，是发现「谁家又上新免费模型」最灵敏的传感器；调用本身走 HF 免费账号每月 $0.10 额度"
     },
     "https://raw.githubusercontent.com/jtig37/free-llm-api-resources/main/README.md": {
@@ -534,7 +532,7 @@
         "glhf.chat (Free Beta)"
       ],
       "free_pairs": {},
-      "checked_at": "2026-12-23 05:10",
+      "checked_at": "2026-12-23 12:06",
       "note": "社区人肉整理的免费 API 汇总（jtig37/free-llm-api-resources），新平台往往先在这里被人发现。解析 HTML 表格中的平台名，监控增删变化"
     }
   },
@@ -545,7 +543,7 @@
       "size": 69009,
       "last_changed": "2026-12-23 05:10",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://docs.bigmodel.cn/cn/guide/start/pricing": {
       "name": "智谱价格",
@@ -553,7 +551,7 @@
       "size": 69320,
       "last_changed": "2026-12-23 05:10",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://platform.kimi.com/docs/pricing/limits": {
       "name": "Kimi 限流",
@@ -561,7 +559,7 @@
       "size": 112375,
       "last_changed": "2026-12-23 05:10",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://platform.minimaxi.com/docs/guides/rate-limits.md": {
       "name": "MiniMax 限流",
@@ -569,7 +567,7 @@
       "size": 3448,
       "last_changed": "2026-12-17 02:32",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://api-docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation": {
       "name": "硅基流动限流",
@@ -577,7 +575,7 @@
       "size": 4149,
       "last_changed": "2026-11-16 11:56",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://platform.baichuan-ai.com/docs-v2/rate-limit": {
       "name": "百川限流",
@@ -585,15 +583,15 @@
       "size": 298,
       "last_changed": "2026-12-22 01:25",
       "first_seen": "2026-10-01 02:37",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://openrouter.ai/docs/api_reference/limits": {
       "name": "OpenRouter 限流",
-      "hash": "7f7244da7e7cde30",
-      "size": 265897,
-      "last_changed": "2026-12-23 05:10",
+      "hash": "3d1ce56d1fbc4190",
+      "size": 269984,
+      "last_changed": "2026-12-23 12:06",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://console.groq.com/docs/rate-limits": {
       "name": "Groq 限流",
@@ -601,7 +599,7 @@
       "size": 5784,
       "last_changed": "2026-12-15 12:16",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://ai.google.dev/gemini-api/docs/rate-limits": {
       "name": "Gemini 限流",
@@ -609,7 +607,7 @@
       "size": 23138,
       "last_changed": "2026-12-19 11:12",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://ai.google.dev/gemini-api/docs/pricing": {
       "name": "Gemini 定价",
@@ -617,7 +615,7 @@
       "size": 119006,
       "last_changed": "2026-12-22 01:25",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://inference-docs.cerebras.ai/support/rate-limits": {
       "name": "Cerebras 限流",
@@ -625,7 +623,7 @@
       "size": 82590,
       "last_changed": "2026-12-23 05:10",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://developers.cloudflare.com/workers-ai/platform/pricing/": {
       "name": "Cloudflare 定价",
@@ -633,7 +631,7 @@
       "size": 16059,
       "last_changed": "2026-12-15 12:16",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://docs.sambanova.ai/docs/en/models/rate-limits": {
       "name": "SambaNova 限流",
@@ -645,11 +643,11 @@
     },
     "https://mistral.ai/pricing": {
       "name": "Mistral 价格",
-      "hash": "3040d6a18bbbeb4e",
-      "size": 11535,
-      "last_changed": "2026-12-23 05:10",
+      "hash": "7131152e524bcc89",
+      "size": 11524,
+      "last_changed": "2026-12-23 12:06",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     },
     "https://docs.cline.bot/getting-started/free-models.md": {
       "name": "Cline 免费模型",
@@ -657,9 +655,9 @@
       "size": 4689,
       "last_changed": "2026-12-17 02:32",
       "first_seen": "2026-10-01 02:53",
-      "checked_at": "2026-12-23 05:10"
+      "checked_at": "2026-12-23 12:06"
     }
   },
-  "updated_at": "2026-12-23 05:10:46",
+  "updated_at": "2026-12-23 12:06:36",
   "note": "外部清单的模型 ID 快照 + 官方文档页的内容摘要。由 update_list.py 自动维护，用来发现「别家清单变了」和「官方政策页改了」。"
 }
