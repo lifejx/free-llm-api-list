@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 3 个，剔除 5 个",
-  "updated_at": "2026-12-23 12:06:55",
+  "last_action": "本轮新纳入 5 个，剔除 3 个",
+  "updated_at": "2026-12-23 23:22:40",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -74,7 +74,7 @@
         "adopted_at": "2026-11-07 11:50:28",
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
-        "last_status": "ok"
+        "last_status": "rate_limited"
       },
       "recursive/flint-v1.1:free": {
         "context": 262144,
@@ -136,9 +136,9 @@
         "context": 1000000,
         "basis": "确认免费",
         "adopted_at": "2026-12-23 12:06:36",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 bad_request",
+        "last_fail": "2026-12-23 23:22 bad_request",
         "last_status": "bad_request"
       }
     },
@@ -161,49 +161,67 @@
       }
     },
     "SILICONFLOW_KEY": {
-      "Qwen/Qwen3-32B": {
-        "context": 131072,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-23 05:10:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 auth_error",
-        "last_status": "auth_error"
-      },
-      "sensenova/SenseNova-U1.6-8B-MoT": {
-        "context": "",
-        "basis": "确认免费",
-        "adopted_at": "2026-12-23 05:10:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 auth_error",
-        "last_status": "auth_error"
-      },
-      "zai-org/GLM-5.3": {
-        "context": 1048576,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-23 05:10:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 auth_error",
-        "last_status": "auth_error"
-      },
       "OpenMOSS-Team/MOSS-Image": {
         "context": "",
         "basis": "确认免费",
         "adopted_at": "2026-12-23 12:06:36",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 auth_error",
+        "last_fail": "2026-12-23 23:22 auth_error",
         "last_status": "auth_error"
       },
       "THUDM/GLM-4-9B-0414": {
         "context": 32768,
         "basis": "确认免费",
         "adopted_at": "2026-12-23 12:06:36",
+        "fail_streak": 2,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-23 23:22 auth_error",
+        "last_status": "auth_error"
+      },
+      "Qwen/Qwen2.5-72B-Instruct-128K": {
+        "context": 131072,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-23 23:22:20",
         "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-23 12:06 auth_error",
+        "last_fail": "2026-12-23 23:22 auth_error",
+        "last_status": "auth_error"
+      },
+      "Qwen/Qwen3.5-35B-A3B": {
+        "context": 262144,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-23 23:22:20",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-23 23:22 auth_error",
+        "last_status": "auth_error"
+      },
+      "THUDM/GLM-4-32B-0414": {
+        "context": 32768,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-23 23:22:20",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-23 23:22 auth_error",
+        "last_status": "auth_error"
+      },
+      "XingChenAGI/XingChenGSR-V1.0": {
+        "context": "",
+        "basis": "确认免费",
+        "adopted_at": "2026-12-23 23:22:20",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-23 23:22 auth_error",
+        "last_status": "auth_error"
+      },
+      "deepseek-ai/DeepSeek-R1": {
+        "context": 163840,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-23 23:22:20",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-23 23:22 auth_error",
         "last_status": "auth_error"
       }
     }
