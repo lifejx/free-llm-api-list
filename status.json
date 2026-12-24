@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:16:06Z",
-  "generated_at_cst": "2026-12-24 23:16:06",
-  "elapsed_seconds": 19.51,
+  "generated_at": "2026-12-24T20:57:13Z",
+  "generated_at_cst": "2026-12-25 04:57:13",
+  "elapsed_seconds": 16.52,
   "cron": "0 */8 * * *",
   "adopt_mode": "safe",
   "summary": {
@@ -34,35 +34,20 @@
     "models_confirmed": 16,
     "models_auto": 25
   },
-  "changes": [
-    {
-      "provider": "智谱 AI (BigModel)",
-      "env": "ZHIPU_KEY",
-      "model": "glm-4.7-flash",
-      "from": "rate_limited",
-      "to": "ok"
-    },
-    {
-      "provider": "智谱 AI (BigModel)",
-      "env": "ZHIPU_KEY",
-      "model": "glm-z1-flash",
-      "from": "rate_limited",
-      "to": "ok"
-    }
-  ],
+  "changes": [],
   "uptime": {
-    "records": 227,
+    "records": 228,
     "since": "2026-09-30 19:57",
-    "until": "2026-12-24 23:16",
+    "until": "2026-12-25 04:57",
     "providers": [
       {
         "env": "OPENROUTER_KEY",
         "name": "OpenRouter",
-        "runs": 224,
-        "rate_limited": 833,
-        "ok": 2150,
+        "runs": 225,
+        "rate_limited": 839,
+        "ok": 2158,
         "catalog_only": 265,
-        "missing": 272,
+        "missing": 274,
         "auth_error": 216,
         "probe_bad": 0,
         "peak_hour": 11
@@ -70,11 +55,11 @@
       {
         "env": "VOLC_ARK_KEY",
         "name": "火山方舟 Volcengine Ark",
-        "runs": 224,
-        "rate_limited": 368,
+        "runs": 225,
+        "rate_limited": 374,
         "ok": 167,
         "catalog_only": 0,
-        "missing": 94,
+        "missing": 95,
         "auth_error": 0,
         "probe_bad": 1,
         "peak_hour": 12
@@ -82,9 +67,9 @@
       {
         "env": "ZHIPU_KEY",
         "name": "智谱 AI (BigModel)",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 161,
-        "ok": 665,
+        "ok": 669,
         "catalog_only": 0,
         "missing": 0,
         "auth_error": 0,
@@ -94,7 +79,7 @@
       {
         "env": "MOONSHOT_KEY",
         "name": "月之暗面 Kimi",
-        "runs": 225,
+        "runs": 226,
         "rate_limited": 107,
         "ok": 0,
         "catalog_only": 0,
@@ -106,9 +91,9 @@
       {
         "env": "MODELSCOPE_KEY",
         "name": "魔搭 ModelScope",
-        "runs": 226,
-        "rate_limited": 36,
-        "ok": 148,
+        "runs": 227,
+        "rate_limited": 37,
+        "ok": 149,
         "catalog_only": 33,
         "missing": 6,
         "auth_error": 359,
@@ -118,12 +103,12 @@
       {
         "env": "SILICONFLOW_KEY",
         "name": "硅基流动 SiliconFlow",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 30,
         "ok": 2017,
         "catalog_only": 18,
         "missing": 0,
-        "auth_error": 364,
+        "auth_error": 378,
         "probe_bad": 0,
         "peak_hour": 23
       },
@@ -142,7 +127,7 @@
       {
         "env": "CEREBRAS_KEY",
         "name": "Cerebras",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -154,7 +139,7 @@
       {
         "env": "CLOUDFLARE_API_TOKEN",
         "name": "Cloudflare Workers AI",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -190,7 +175,7 @@
       {
         "env": "GEMINI_KEY",
         "name": "Google Gemini",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -202,7 +187,7 @@
       {
         "env": "GROQ_KEY",
         "name": "Groq",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -226,7 +211,7 @@
       {
         "env": "MINIMAX_KEY",
         "name": "MiniMax",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -238,7 +223,7 @@
       {
         "env": "MISTRAL_KEY",
         "name": "Mistral AI",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -250,19 +235,19 @@
       {
         "env": "NVIDIA_KEY",
         "name": "NVIDIA NIM",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
-        "catalog_only": 572,
-        "missing": 542,
+        "catalog_only": 573,
+        "missing": 546,
         "auth_error": 0,
-        "probe_bad": 77,
+        "probe_bad": 78,
         "peak_hour": null
       },
       {
         "env": "NEBIUS_KEY",
         "name": "Nebius Token Factory",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -274,11 +259,11 @@
       {
         "env": "NOVITA_KEY",
         "name": "Novita AI",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
-        "catalog_only": 1259,
-        "missing": 33,
+        "catalog_only": 1260,
+        "missing": 35,
         "auth_error": 0,
         "probe_bad": 0,
         "peak_hour": null
@@ -286,11 +271,11 @@
       {
         "env": "SAMBANOVA_KEY",
         "name": "SambaNova (SambaCloud)",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
-        "catalog_only": 592,
-        "missing": 296,
+        "catalog_only": 593,
+        "missing": 299,
         "auth_error": 0,
         "probe_bad": 1,
         "peak_hour": null
@@ -298,7 +283,7 @@
       {
         "env": "TOGETHER_KEY",
         "name": "Together AI",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -310,7 +295,7 @@
       {
         "env": "BAICHUAN_KEY",
         "name": "百川智能 Baichuan",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -322,7 +307,7 @@
       {
         "env": "QIANFAN_KEY",
         "name": "百度千帆 Qianfan",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -334,7 +319,7 @@
       {
         "env": "HUNYUAN_KEY",
         "name": "腾讯混元 / TokenHub",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -346,7 +331,7 @@
       {
         "env": "SPARK_KEY",
         "name": "讯飞星火 Spark",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -358,7 +343,7 @@
       {
         "env": "STEPFUN_KEY",
         "name": "阶跃星辰 StepFun",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -370,7 +355,7 @@
       {
         "env": "DASHSCOPE_KEY",
         "name": "阿里云百炼 DashScope",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
@@ -382,13 +367,13 @@
       {
         "env": "YI_KEY",
         "name": "零一万物 Yi",
-        "runs": 224,
+        "runs": 225,
         "rate_limited": 0,
         "ok": 0,
         "catalog_only": 0,
         "missing": 0,
         "auth_error": 0,
-        "probe_bad": 224,
+        "probe_bad": 225,
         "peak_hour": null
       }
     ]
@@ -400,19 +385,15 @@
         "url": "https://api.cline.bot/api/v1/models",
         "note": "Cline 用量计费通道的目录；实测与 OpenRouter 一致（464 个），用来交叉验证",
         "count": 383,
-        "added": [
-          "tencent/hy4.1-flash"
-        ],
-        "removed": [
-          "thinkingmachines/inkling-small"
-        ],
+        "added": [],
+        "removed": [],
         "free_count": 0,
         "free_pairs": {},
         "free_added": [],
         "free_removed": [],
-        "changed": true,
+        "changed": false,
         "error": "",
-        "checked_at": "2026-12-24 23:16"
+        "checked_at": "2026-12-25 04:57"
       },
       {
         "name": "HuggingFace Router 目录",
@@ -420,11 +401,10 @@
         "note": "HF 聚合 15+ 家供应商的实时路由目录，匿名即可读，每个「模型×供应商」组合自带定价、supports_tools、上下文。is_free 或定价 0/0 的 live 组合记为「0 元组合」，是发现「谁家又上新免费模型」最灵敏的传感器；调用本身走 HF 免费账号每月 $0.10 额度",
         "count": 109,
         "added": [
-          "tencent/Hy4.1-flash"
+          "CohereLabs/c4ai-command-r-08-2024"
         ],
         "removed": [
-          "CohereLabs/c4ai-command-r-08-2024",
-          "thinkingmachines/Inkling-Small"
+          "Qwen/Qwen2.5-VL-72B-Instruct"
         ],
         "free_count": 0,
         "free_pairs": {},
@@ -432,7 +412,7 @@
         "free_removed": [],
         "changed": true,
         "error": "",
-        "checked_at": "2026-12-24 23:16"
+        "checked_at": "2026-12-25 04:57"
       },
       {
         "name": "社区免费清单 (jtig37)",
@@ -447,7 +427,7 @@
         "free_removed": [],
         "changed": false,
         "error": "",
-        "checked_at": "2026-12-24 23:16"
+        "checked_at": "2026-12-25 04:57"
       }
     ],
     "docs": [
@@ -455,8 +435,8 @@
         "name": "OpenRouter 限流",
         "url": "https://openrouter.ai/docs/api_reference/limits",
         "changed": true,
-        "last_changed": "2026-12-24 23:16",
-        "size": 269945,
+        "last_changed": "2026-12-25 04:57",
+        "size": 272880,
         "first_seen": "2026-10-01 02:53",
         "error": ""
       },
@@ -490,8 +470,8 @@
       {
         "name": "Cerebras 限流",
         "url": "https://inference-docs.cerebras.ai/support/rate-limits",
-        "changed": false,
-        "last_changed": "2026-12-24 12:13",
+        "changed": true,
+        "last_changed": "2026-12-25 04:57",
         "size": 82590,
         "first_seen": "2026-10-01 02:53",
         "error": ""
@@ -508,8 +488,8 @@
       {
         "name": "SambaNova 限流",
         "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
-        "changed": false,
-        "last_changed": "2026-12-24 12:13",
+        "changed": true,
+        "last_changed": "2026-12-25 04:57",
         "size": 89242,
         "first_seen": "2026-10-01 02:53",
         "error": ""
@@ -535,8 +515,8 @@
       {
         "name": "智谱限流",
         "url": "https://docs.bigmodel.cn/cn/api/rate-limit",
-        "changed": false,
-        "last_changed": "2026-12-24 12:13",
+        "changed": true,
+        "last_changed": "2026-12-25 04:57",
         "size": 69009,
         "first_seen": "2026-10-01 02:37",
         "error": ""
@@ -544,8 +524,8 @@
       {
         "name": "智谱价格",
         "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "changed": false,
-        "last_changed": "2026-12-24 12:13",
+        "changed": true,
+        "last_changed": "2026-12-25 04:57",
         "size": 69320,
         "first_seen": "2026-10-01 02:37",
         "error": ""
@@ -554,7 +534,7 @@
         "name": "Kimi 限流",
         "url": "https://platform.kimi.com/docs/pricing/limits",
         "changed": true,
-        "last_changed": "2026-12-24 23:16",
+        "last_changed": "2026-12-25 04:57",
         "size": 112392,
         "first_seen": "2026-10-01 02:37",
         "error": ""
@@ -583,7 +563,7 @@
         "changed": false,
         "last_changed": "",
         "size": 0,
-        "first_seen": "2026-12-24 23:16",
+        "first_seen": "2026-12-25 04:57",
         "error": "HTTP 404"
       },
       {
@@ -598,59 +578,50 @@
     ]
   },
   "discovery": {
-    "newly_adopted": 5,
+    "newly_adopted": 3,
     "adopted": [
       {
         "provider": "硅基流动 SiliconFlow",
         "env": "SILICONFLOW_KEY",
-        "model": "Qwen/Qwen2.5-72B-Instruct-128K",
+        "model": "Qwen/Qwen3-32B",
         "basis": "确认免费",
         "context": 131072
       },
       {
         "provider": "硅基流动 SiliconFlow",
         "env": "SILICONFLOW_KEY",
-        "model": "Qwen/Qwen3.5-35B-A3B",
-        "basis": "确认免费",
-        "context": 262144
-      },
-      {
-        "provider": "硅基流动 SiliconFlow",
-        "env": "SILICONFLOW_KEY",
-        "model": "THUDM/GLM-4-32B-0414",
-        "basis": "确认免费",
-        "context": 32768
-      },
-      {
-        "provider": "硅基流动 SiliconFlow",
-        "env": "SILICONFLOW_KEY",
-        "model": "XingChenAGI/XingChenGSR-V1.0",
+        "model": "sensenova/SenseNova-U1.6-8B-MoT",
         "basis": "确认免费",
         "context": ""
       },
       {
         "provider": "硅基流动 SiliconFlow",
         "env": "SILICONFLOW_KEY",
-        "model": "deepseek-ai/DeepSeek-R1",
+        "model": "zai-org/GLM-5.3",
         "basis": "确认免费",
-        "context": 163840
+        "context": 1048576
       }
     ],
     "dropped": [
       {
         "env": "SILICONFLOW_KEY",
-        "model": "Qwen/Qwen3-32B",
+        "model": "OpenMOSS-Team/MOSS-Image",
         "reason": "连续 3 轮实测失败（最近：auth_error）"
       },
       {
         "env": "SILICONFLOW_KEY",
-        "model": "sensenova/SenseNova-U1.6-8B-MoT",
+        "model": "THUDM/GLM-4-9B-0414",
         "reason": "连续 3 轮实测失败（最近：auth_error）"
       },
       {
-        "env": "SILICONFLOW_KEY",
-        "model": "zai-org/GLM-5.3",
-        "reason": "连续 3 轮实测失败（最近：auth_error）"
+        "env": "OPENROUTER_KEY",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "reason": "连续 3 轮实测失败（最近：not_found）"
+      },
+      {
+        "env": "OPENROUTER_KEY",
+        "model": "scaledown/toolcall:free",
+        "reason": "连续 3 轮实测失败（最近：bad_request）"
       }
     ],
     "absent": [],
@@ -1133,7 +1104,7 @@
         {
           "id": "glm-4.7-flash",
           "context": 200000,
-          "note": "",
+          "note": "（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "ok",
@@ -1141,21 +1112,21 @@
           "latency_ms": 792,
           "tools": null,
           "tools_note": "限流/额度不足，工具能力本轮未测",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "glm-4-flash-250414",
           "context": 128000,
-          "note": "（轮换中，沿用上轮结果）",
+          "note": "",
           "auto": false,
           "source": "人工登记",
           "status": "ok",
           "http": 200,
-          "latency_ms": 492,
+          "latency_ms": 541,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "glm-z1-flash",
@@ -1165,10 +1136,10 @@
           "source": "人工登记",
           "status": "ok",
           "http": 200,
-          "latency_ms": 488,
+          "latency_ms": 540,
           "tools": "accepted",
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "glm-4v-flash",
@@ -1178,10 +1149,10 @@
           "source": "人工登记",
           "status": "ok",
           "http": 200,
-          "latency_ms": 440,
+          "latency_ms": 663,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -1293,10 +1264,10 @@
           "source": "人工登记",
           "status": "bad_request",
           "http": 400,
-          "latency_ms": 723,
+          "latency_ms": 1149,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "kimi-k2.5",
@@ -1306,10 +1277,10 @@
           "source": "人工登记",
           "status": "bad_request",
           "http": 400,
-          "latency_ms": 771,
+          "latency_ms": 1110,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "kimi-k2.7-code",
@@ -1319,10 +1290,10 @@
           "source": "人工登记",
           "status": "bad_request",
           "http": 400,
-          "latency_ms": 744,
+          "latency_ms": 1101,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -1439,7 +1410,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen3.8-flash",
@@ -1452,7 +1423,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen-plus",
@@ -1465,7 +1436,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen-turbo",
@@ -1478,7 +1449,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen-long",
@@ -1491,7 +1462,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -1606,7 +1577,7 @@
           "latency_ms": 608,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -1620,7 +1591,7 @@
           "latency_ms": 605,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -1634,7 +1605,7 @@
           "latency_ms": 599,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -1648,54 +1619,13 @@
           "latency_ms": 470,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
-        },
-        {
-          "id": "Qwen/Qwen3-32B",
-          "context": 131072,
-          "note": "Token is invalid.（轮换中，沿用上轮结果）",
-          "auto": true,
-          "source": "自动发现",
-          "status": "auth_error",
-          "http": 401,
-          "latency_ms": 471,
-          "tools": null,
-          "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
-        },
-        {
-          "id": "sensenova/SenseNova-U1.6-8B-MoT",
-          "context": "",
-          "note": "Token is invalid.（轮换中，沿用上轮结果）",
-          "auto": true,
-          "source": "自动发现",
-          "status": "auth_error",
-          "http": 401,
-          "latency_ms": 467,
-          "tools": null,
-          "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
-        },
-        {
-          "id": "zai-org/GLM-5.3",
-          "context": 1048576,
-          "note": "Token is invalid.",
-          "auto": true,
-          "source": "自动发现",
-          "status": "auth_error",
-          "http": 401,
-          "latency_ms": 492,
-          "tools": null,
-          "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
         },
         {
           "id": "OpenMOSS-Team/MOSS-Image",
           "context": "",
-          "note": "Token is invalid.",
+          "note": "Token is invalid.（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "auth_error",
@@ -1703,12 +1633,13 @@
           "latency_ms": 486,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "THUDM/GLM-4-9B-0414",
           "context": 32768,
-          "note": "Token is invalid.",
+          "note": "Token is invalid.（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "auth_error",
@@ -1716,7 +1647,8 @@
           "latency_ms": 493,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "Qwen/Qwen2.5-72B-Instruct-128K",
@@ -1729,7 +1661,7 @@
           "latency_ms": 463,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -1743,7 +1675,7 @@
           "latency_ms": 465,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -1757,35 +1689,74 @@
           "latency_ms": 535,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
           "id": "XingChenAGI/XingChenGSR-V1.0",
+          "context": "",
+          "note": "Token is invalid.",
+          "auto": true,
+          "source": "自动发现",
+          "status": "auth_error",
+          "http": 401,
+          "latency_ms": 584,
+          "tools": null,
+          "tools_note": "",
+          "checked_at": "2026-12-25 04:57:13"
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-R1",
+          "context": 163840,
+          "note": "Token is invalid.",
+          "auto": true,
+          "source": "自动发现",
+          "status": "auth_error",
+          "http": 401,
+          "latency_ms": 581,
+          "tools": null,
+          "tools_note": "",
+          "checked_at": "2026-12-25 04:57:13"
+        },
+        {
+          "id": "Qwen/Qwen3-32B",
+          "context": 131072,
+          "note": "Token is invalid.",
+          "auto": true,
+          "source": "自动发现",
+          "status": "auth_error",
+          "http": 401,
+          "latency_ms": 586,
+          "tools": null,
+          "tools_note": "",
+          "checked_at": "2026-12-25 04:57:13"
+        },
+        {
+          "id": "sensenova/SenseNova-U1.6-8B-MoT",
           "context": "",
           "note": "Token is invalid.（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "auth_error",
           "http": 401,
-          "latency_ms": 536,
+          "latency_ms": 467,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
-          "id": "deepseek-ai/DeepSeek-R1",
-          "context": 163840,
+          "id": "zai-org/GLM-5.3",
+          "context": 1048576,
           "note": "Token is invalid.（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "auth_error",
           "http": 401,
-          "latency_ms": 544,
+          "latency_ms": 492,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         }
       ]
@@ -1893,7 +1864,7 @@
         {
           "id": "Qwen/Qwen3.8-27B",
           "context": "",
-          "note": "",
+          "note": "（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "ok",
@@ -1901,34 +1872,34 @@
           "latency_ms": 1514,
           "tools": "yes",
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash",
           "context": "",
-          "note": "Model id : deepseek-ai/DeepSeek-V4.1-Flash , has no provider supported（轮换中，沿用上轮结果）",
+          "note": "Model id : deepseek-ai/DeepSeek-V4.1-Flash , has no provider supported",
           "auto": false,
           "source": "人工登记",
           "status": "bad_request",
           "http": 400,
-          "latency_ms": 650,
+          "latency_ms": 1055,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "ZhipuAI/GLM-4.7-Flash",
           "context": "",
-          "note": "您的账户已达到速率限制，请您控制请求频率",
+          "note": "该模型当前访问量过大，请您稍后再试",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
           "http": 429,
-          "latency_ms": 891,
+          "latency_ms": 1237,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "stepfun-ai/Step-3.7-Flash",
@@ -1938,10 +1909,10 @@
           "source": "人工登记",
           "status": "bad_request",
           "http": 400,
-          "latency_ms": 713,
+          "latency_ms": 1088,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2058,7 +2029,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "hy3-preview",
@@ -2071,7 +2042,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2188,7 +2159,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "ERNIE-4.5-Turbo-32K",
@@ -2201,7 +2172,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "DeepSeek-R1",
@@ -2214,7 +2185,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "Kimi-K2-Instruct",
@@ -2227,7 +2198,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2304,7 +2275,7 @@
       "missing_env": [],
       "probe": "online",
       "probe_http": 401,
-      "probe_note": "The API key format is incorrect. Request id: 0217981253739174ebcb86fd234a9cf7780741b795c6db01653bd",
+      "probe_note": "The API key format is incorrect. Request id: 021798145840053d20024ba460e1490da41fba16304e610172a40",
       "catalog": {
         "ok": true,
         "count": 55,
@@ -2334,7 +2305,7 @@
         {
           "id": "doubao-seed-2-1-pro-260628",
           "context": "",
-          "note": "The request failed because your account has an overdue balance. Request id: 021798125381037fbcc013cde10a689f8f390ac862f8b042d7fbb",
+          "note": "The request failed because your account has an overdue balance. Request id: 021798125381037fbcc013cde10a689f8f390ac862f8b042d7fbb（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
@@ -2342,12 +2313,13 @@
           "latency_ms": 810,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "doubao-seed-2-1-lite-260915",
           "context": "",
-          "note": "The request failed because your account has an overdue balance. Request id: 0217981253813536be565a09cf39c914f18dfcb4ec7b34f2e40b6",
+          "note": "The request failed because your account has an overdue balance. Request id: 0217981253813536be565a09cf39c914f18dfcb4ec7b34f2e40b6（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
@@ -2355,49 +2327,47 @@
           "latency_ms": 1205,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "doubao-seed-2-1-turbo-260628",
           "context": "",
-          "note": "Your account 2125452539 has not activated the model doubao-seed-2-1-turbo-260628. Please activate the model service in the Ark Console. Request id: 021798059536184b79d8748f7bc7d5b…（轮换中，沿用上轮结果）",
+          "note": "Your account 2125452539 has not activated the model doubao-seed-2-1-turbo-260628. Please activate the model service in the Ark Console. Request id: 02179814584959618d6e3628ce906dc…",
           "auto": false,
           "source": "人工登记",
           "status": "not_found",
           "http": 404,
-          "latency_ms": 963,
+          "latency_ms": 1485,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "doubao-seed-2-1-pro-260915",
           "context": "",
-          "note": "The request failed because your account has an overdue balance. Request id: 0217980856395914aa8fafbe9055982037cfb2f5ec29c22779d4a（轮换中，沿用上轮结果）",
+          "note": "The request failed because your account has an overdue balance. Request id: 021798145849660ec6553b2bbb2bcb1bdf9627ab55f9f646f6048",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
           "http": 403,
-          "latency_ms": 831,
+          "latency_ms": 1055,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "deepseek-v4-1-flash-261017",
           "context": "",
-          "note": "The request failed because your account has an overdue balance. Request id: 0217980856395473ae70deb993b0580bab03c74c65afc7cd1af2c（轮换中，沿用上轮结果）",
+          "note": "The request failed because your account has an overdue balance. Request id: 0217981458498593906a72ab000b5ec26f7911656631d35a89f22",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
           "http": 403,
-          "latency_ms": 811,
+          "latency_ms": 1028,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "glm-5-3-flash-260828",
@@ -2410,13 +2380,13 @@
           "latency_ms": 1049,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
           "id": "kimi-k3-1-pro-261024",
           "context": "",
-          "note": "The request failed because your account has an overdue balance. Request id: 021798125385284f5028489cb353b460b901382cc7748693b7140",
+          "note": "The request failed because your account has an overdue balance. Request id: 021798125385284f5028489cb353b460b901382cc7748693b7140（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "rate_limited",
@@ -2424,7 +2394,8 @@
           "latency_ms": 4308,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         }
       ]
     },
@@ -2539,7 +2510,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2656,7 +2627,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "MiniMax-M2.7",
@@ -2669,7 +2640,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "MiniMax-M2.5",
@@ -2682,7 +2653,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2799,7 +2770,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -2914,7 +2885,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "yi-vision-v2",
@@ -2927,7 +2898,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -3043,7 +3014,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "Baichuan-M3-Plus",
@@ -3056,7 +3027,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -3162,7 +3133,7 @@
         {
           "id": "openrouter/free",
           "context": 200000,
-          "note": "",
+          "note": "（轮换中，沿用上轮结果）",
           "auto": false,
           "source": "人工登记",
           "status": "ok",
@@ -3170,49 +3141,47 @@
           "latency_ms": 444,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "qwen/qwen3.8-27b:free",
           "context": 262144,
-          "note": "This model is unavailable for free. The paid version is available now - use this slug instead: qwen/qwen3.8-27b（轮换中，沿用上轮结果）",
+          "note": "This model is unavailable for free. The paid version is available now - use this slug instead: qwen/qwen3.8-27b",
           "auto": false,
           "source": "人工登记",
           "status": "not_found",
           "http": 404,
-          "latency_ms": 235,
+          "latency_ms": 191,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
           "context": 262144,
-          "note": "Provider returned error（轮换中，沿用上轮结果）",
+          "note": "Provider returned error",
           "auto": true,
           "source": "自动发现",
           "status": "rate_limited",
           "http": 429,
-          "latency_ms": 491,
+          "latency_ms": 205,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "google/gemma-4-31b-it:free",
           "context": 262144,
-          "note": "Provider returned error（轮换中，沿用上轮结果）",
+          "note": "Provider returned error",
           "auto": true,
           "source": "自动发现",
           "status": "rate_limited",
           "http": 429,
-          "latency_ms": 240,
+          "latency_ms": 236,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
-          "rotated": true
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -3225,7 +3194,7 @@
           "latency_ms": 311,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3239,7 +3208,7 @@
           "latency_ms": 279,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3253,7 +3222,7 @@
           "latency_ms": 1482,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3267,7 +3236,7 @@
           "latency_ms": 522,
           "tools": "yes",
           "tools_note": "get_weather({\"city\":\"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3281,7 +3250,7 @@
           "latency_ms": 167,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3295,7 +3264,7 @@
           "latency_ms": 1452,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3309,7 +3278,7 @@
           "latency_ms": 1480,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3323,7 +3292,7 @@
           "latency_ms": 856,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3337,7 +3306,7 @@
           "latency_ms": 482,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3351,7 +3320,7 @@
           "latency_ms": 253,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
@@ -3365,13 +3334,13 @@
           "latency_ms": 189,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06",
+          "checked_at": "2026-12-25 04:57:13",
           "rotated": true
         },
         {
           "id": "particle-ai/particle-1:free",
           "context": 1048576,
-          "note": "",
+          "note": "（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "ok",
@@ -3379,12 +3348,13 @@
           "latency_ms": 548,
           "tools": "yes",
           "tools_note": "get_weather({\"city\": \"Beijing\"})",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         },
         {
           "id": "scaledown/toolcall:free",
           "context": 1000000,
-          "note": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
+          "note": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice（轮换中，沿用上轮结果）",
           "auto": true,
           "source": "自动发现",
           "status": "bad_request",
@@ -3392,7 +3362,8 @@
           "latency_ms": 144,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13",
+          "rotated": true
         }
       ]
     },
@@ -3507,7 +3478,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -3520,7 +3491,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -3533,7 +3504,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -3650,7 +3621,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "gemini-3.5-flash",
@@ -3663,7 +3634,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "gemini-3.1-flash-lite",
@@ -3676,7 +3647,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "gemini-2.5-flash",
@@ -3689,7 +3660,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -3805,7 +3776,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "qwen-3.8-27b",
@@ -3818,7 +3789,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -3935,7 +3906,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "mistral-moderation-2603",
@@ -3948,7 +3919,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4065,7 +4036,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "together/Tev1-4B-experimental",
@@ -4078,7 +4049,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4195,7 +4166,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "z-ai/glm-5-3",
@@ -4208,7 +4179,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "moonshotai/kimi-k3",
@@ -4221,7 +4192,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -4234,7 +4205,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -4247,7 +4218,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4363,7 +4334,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "DeepSeek-V3.1",
@@ -4376,7 +4347,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "Meta-Llama-3.3-70B-Instruct",
@@ -4389,7 +4360,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "gpt-oss-120b",
@@ -4402,7 +4373,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4519,7 +4490,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "moonshotai/Kimi-K2.5",
@@ -4532,7 +4503,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4649,7 +4620,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "inclusionai/ling-3.0-flash-sante",
@@ -4662,7 +4633,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "inclusionai/ling-3.0-flash-vl",
@@ -4675,7 +4646,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     },
@@ -4791,7 +4762,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "@cf/qwen/qwen3.8-27b",
@@ -4804,7 +4775,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "@cf/openai/gpt-oss-120b",
@@ -4817,7 +4788,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         },
         {
           "id": "@cf/zai-org/glm-4.7-flash",
@@ -4830,7 +4801,7 @@
           "latency_ms": null,
           "tools": null,
           "tools_note": "",
-          "checked_at": "2026-12-24 23:16:06"
+          "checked_at": "2026-12-25 04:57:13"
         }
       ]
     }

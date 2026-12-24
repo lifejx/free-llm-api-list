@@ -1,7 +1,7 @@
 {
   "note": "本文件由 update_list.py 自动维护：只收录能被机器确证免费的模型，连续 3 轮实测失败会自动剔除。人工请改 providers.json 或 models.custom.json。",
-  "last_action": "本轮新纳入 5 个，剔除 3 个",
-  "updated_at": "2026-12-24 23:16:25",
+  "last_action": "本轮新纳入 3 个，剔除 4 个",
+  "updated_at": "2026-12-25 04:57:30",
   "providers": {
     "OPENROUTER_KEY": {
       "google/gemma-4-26b-a4b-it:free": {
@@ -116,15 +116,6 @@
         "note": "自动发现（确认免费）",
         "last_status": "rate_limited"
       },
-      "nvidia/nemotron-3-ultra-550b-a55b:free": {
-        "context": 1000000,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-22 23:26:14",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_status": "not_found",
-        "last_fail": "2026-12-24 23:16 not_found"
-      },
       "particle-ai/particle-1:free": {
         "context": 1048576,
         "basis": "确认免费",
@@ -132,15 +123,6 @@
         "fail_streak": 0,
         "note": "自动发现（确认免费）",
         "last_status": "ok"
-      },
-      "scaledown/toolcall:free": {
-        "context": 1000000,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-24 12:13:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 bad_request",
-        "last_status": "bad_request"
       }
     },
     "NOVITA_KEY": {
@@ -162,67 +144,76 @@
       }
     },
     "SILICONFLOW_KEY": {
-      "OpenMOSS-Team/MOSS-Image": {
-        "context": "",
-        "basis": "确认免费",
-        "adopted_at": "2026-12-24 12:13:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
-        "last_status": "auth_error"
-      },
-      "THUDM/GLM-4-9B-0414": {
-        "context": 32768,
-        "basis": "确认免费",
-        "adopted_at": "2026-12-24 12:13:46",
-        "fail_streak": 2,
-        "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
-        "last_status": "auth_error"
-      },
       "Qwen/Qwen2.5-72B-Instruct-128K": {
         "context": 131072,
         "basis": "确认免费",
         "adopted_at": "2026-12-24 23:16:06",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
+        "last_fail": "2026-12-25 04:57 auth_error",
         "last_status": "auth_error"
       },
       "Qwen/Qwen3.5-35B-A3B": {
         "context": 262144,
         "basis": "确认免费",
         "adopted_at": "2026-12-24 23:16:06",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
+        "last_fail": "2026-12-25 04:57 auth_error",
         "last_status": "auth_error"
       },
       "THUDM/GLM-4-32B-0414": {
         "context": 32768,
         "basis": "确认免费",
         "adopted_at": "2026-12-24 23:16:06",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
+        "last_fail": "2026-12-25 04:57 auth_error",
         "last_status": "auth_error"
       },
       "XingChenAGI/XingChenGSR-V1.0": {
         "context": "",
         "basis": "确认免费",
         "adopted_at": "2026-12-24 23:16:06",
-        "fail_streak": 1,
+        "fail_streak": 2,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
+        "last_fail": "2026-12-25 04:57 auth_error",
         "last_status": "auth_error"
       },
       "deepseek-ai/DeepSeek-R1": {
         "context": 163840,
         "basis": "确认免费",
         "adopted_at": "2026-12-24 23:16:06",
+        "fail_streak": 2,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-25 04:57 auth_error",
+        "last_status": "auth_error"
+      },
+      "Qwen/Qwen3-32B": {
+        "context": 131072,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-25 04:57:13",
         "fail_streak": 1,
         "note": "自动发现（确认免费）",
-        "last_fail": "2026-12-24 23:16 auth_error",
+        "last_fail": "2026-12-25 04:57 auth_error",
+        "last_status": "auth_error"
+      },
+      "sensenova/SenseNova-U1.6-8B-MoT": {
+        "context": "",
+        "basis": "确认免费",
+        "adopted_at": "2026-12-25 04:57:13",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-25 04:57 auth_error",
+        "last_status": "auth_error"
+      },
+      "zai-org/GLM-5.3": {
+        "context": 1048576,
+        "basis": "确认免费",
+        "adopted_at": "2026-12-25 04:57:13",
+        "fail_streak": 1,
+        "note": "自动发现（确认免费）",
+        "last_fail": "2026-12-25 04:57 auth_error",
         "last_status": "auth_error"
       }
     }
