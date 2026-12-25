@@ -221,3 +221,4 @@
 {"at":"2026-12-25 04:57:13","ok":13,"catalog_only":3,"total":100,"adopted":3,"dropped":4,"changes":[]}
 {"at":"2026-12-25 11:56:09","ok":13,"catalog_only":3,"total":100,"adopted":4,"dropped":5,"changes":[]}
 {"at":"2026-12-25 23:21:36","ok":13,"catalog_only":3,"total":99,"adopted":4,"dropped":3,"changes":[{"provider":"智谱 AI (BigModel)","env":"ZHIPU_KEY","model":"glm-4.7-flash","from":"ok","to":"rate_limited"},{"provider":"OpenRouter","env":"OPENROUTER_KEY","model":"liquid/lfm-3-1.7b:free","from":"rate_limited","to":"ok"}]}
+{"at":"2026-12-26 05:00:10","ok":14,"catalog_only":3,"total":99,"adopted":3,"dropped":4,"changes":[{"provider":"魔搭 ModelScope","env":"MODELSCOPE_KEY","model":"ZhipuAI/GLM-4.7-Flash","from":"rate_limited","to":"ok"}]}
